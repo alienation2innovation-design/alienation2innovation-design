@@ -1,31 +1,28 @@
 # Gary J. Barrios
 
-**AI Application Engineer · Automation Builder · Founder of Barrios A2I**
+**AI Application Engineering · Workflow Automation · Founder, Barrios A2I**
 
-I build practical AI assistants and automation systems that turn repetitive business work into reliable, human-controlled workflows.
+I build conversational applications, workflow tools and automation pipelines. These repositories contain implementation code, tests and technical notes so you can examine how the systems work.
 
-My flagship project is **NEXUS**, a production-minded AI assistant for helping small businesses identify automation opportunities without invented pricing, exaggerated capabilities, or unsafe promises.
+## Engineering projects
 
-## Featured project
-
-### [NEXUS AI Assistant — Public Engineering Case Study](https://github.com/alienation2innovation-design/nexus-ai-assistant-portfolio)
-
-- TypeScript and Node.js conversational application
-- layered truthfulness, privacy, consent, and quote-only pricing controls
-- provider isolation, encrypted persistence, rate and spend limits
-- staging-first deployment, health checks, backups, and rollback rehearsals
-- private engineering suite with more than 10,000 automated tests
-
-**[Try the live beta at barriosa2i.com](https://www.barriosa2i.com/)**
+| Project | Focus | Explore the code |
+| --- | --- | --- |
+| **[NEXUS AI Assistant](https://github.com/alienation2innovation-design/nexus-ai-assistant)** | TypeScript conversational application with policy controls, streaming responses and automated verification | [Application](https://github.com/alienation2innovation-design/nexus-ai-assistant/tree/main/src) · [Tests](https://github.com/alienation2innovation-design/nexus-ai-assistant/tree/main/tests) |
+| **[VRChat Avatar Factory](https://github.com/alienation2innovation-design/vrchat-avatar-factory-source)** | Python and C# automation for generated-character transfer, rigging, Unity integration and validation; active development | [Pipeline](https://github.com/alienation2innovation-design/vrchat-avatar-factory-source/tree/main/factory) · [Unity](https://github.com/alienation2innovation-design/vrchat-avatar-factory-source/tree/main/unity) · [Tests](https://github.com/alienation2innovation-design/vrchat-avatar-factory-source/tree/main/tests) |
+| **[Operations Command Center](https://github.com/alienation2innovation-design/operations-command-center)** | React workflow dashboard with typed contracts and assistant interaction patterns; frontend prototype using synthetic data | [Application](https://github.com/alienation2innovation-design/operations-command-center/tree/main/src) · [Contracts](https://github.com/alienation2innovation-design/operations-command-center/tree/main/src/types) |
+| **[Barrios A2I Website](https://github.com/alienation2innovation-design/barrios-a2i-website)** | Business website, application routes and interface components | [Application](https://github.com/alienation2innovation-design/barrios-a2i-website/tree/master/app) · [Components](https://github.com/alienation2innovation-design/barrios-a2i-website/tree/master/components) |
 
 ## Technical focus
 
-`TypeScript` · `Node.js` · `SQLite` · `AI/LLM integration` · `API design` · `Automation` · `Testing` · `Railway` · `Vercel` · `GitHub`
+TypeScript · JavaScript · Python · C# · Node.js · React · API integration · Automated testing · Workflow orchestration · Blender/Unity tooling
 
 ## How I work
 
-I use AI-assisted engineering tools as force multipliers while keeping architecture, safety boundaries, verification, and release decisions under human control. Generated work is reviewed and tested before it is trusted.
+I direct product requirements, implementation, review and verification using AI-assisted engineering tools. Each project's README distinguishes implemented code, exercised checks, demonstrations and unresolved work. Upstream libraries and scaffolding remain attributed.
+
+The source snapshots omit credentials, personal records, generated avatar assets and private operational history. Publication dates are not the start dates of the projects. Source visibility also does not imply that every feature is deployed.
 
 ## Contact
 
-[barriosa2i.com](https://www.barriosa2i.com/) · [alienation2innovation@gmail.com](mailto:alienation2innovation@gmail.com)
+[Barrios A2I](https://www.barriosa2i.com/) · [alienation2innovation@gmail.com](mailto:alienation2innovation@gmail.com)
